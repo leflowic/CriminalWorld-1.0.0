@@ -1,0 +1,23 @@
+{
+  "parent": "item/carrot_on_a_stick",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 21003
+      },
+      "model": "criminalworld:item/cctv_camera3d"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21004
+      },
+      "model": "criminalworld:item/street_lamp3d"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21005
+      },
+      "model": "criminalworld:item/vendor_stall3d"
+    }
+  ]
+}

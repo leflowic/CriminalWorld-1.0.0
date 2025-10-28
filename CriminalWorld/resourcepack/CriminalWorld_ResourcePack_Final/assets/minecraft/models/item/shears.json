@@ -1,0 +1,11 @@
+{
+  "parent": "item/shears",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 20001
+      },
+      "model": "criminalworld:item/lockpick"
+    }
+  ]
+}

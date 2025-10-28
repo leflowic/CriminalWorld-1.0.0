@@ -1,0 +1,22 @@
+name: CriminalWorld
+main: com.cw.plugin.CriminalWorld
+version: 1.0.0
+api-version: '1.21'
+authors: [ "you" ]
+commands:
+  criminal:
+    description: Criminal world commands
+    usage: /criminal <create|tp|setspawn|reload|gen>
+  cwgive:
+    description: Give CW items/props
+    usage: /cwgive <player> <item|prop>
+    aliases: [ cg ]
+  blackmarket:
+    description: Open Black Market
+    usage: /blackmarket
+  cwplace:
+    description: Place a CW prop display at your feet
+    usage: /cwplace <prop>
+permissions:
+  criminalworld.admin:
+    default: op

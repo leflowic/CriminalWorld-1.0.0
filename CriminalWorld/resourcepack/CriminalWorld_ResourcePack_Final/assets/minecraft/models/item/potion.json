@@ -1,0 +1,11 @@
+{
+  "parent": "item/potion",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 20012
+      },
+      "model": "criminalworld:item/adrenaline_shot"
+    }
+  ]
+}

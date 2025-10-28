@@ -1,0 +1,11 @@
+{
+  "parent": "item/splash_potion",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 21001
+      },
+      "model": "criminalworld:item/molotov3d"
+    }
+  ]
+}

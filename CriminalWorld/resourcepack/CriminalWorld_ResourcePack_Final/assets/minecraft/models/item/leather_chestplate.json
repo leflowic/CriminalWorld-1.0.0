@@ -1,0 +1,11 @@
+{
+  "parent": "item/leather_chestplate",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 20009
+      },
+      "model": "criminalworld:item/kevlar_vest"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "item/emerald",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 20005
+      },
+      "model": "criminalworld:item/dirty_money"
+    }
+  ]
+}

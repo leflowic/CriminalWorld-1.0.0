@@ -1,0 +1,11 @@
+{
+  "parent": "item/arrow",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 20008
+      },
+      "model": "criminalworld:item/ammo_9mm"
+    }
+  ]
+}

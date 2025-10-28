@@ -1,0 +1,45 @@
+# Resource pack hosted URL (optional)
+resource-pack:
+  url: ""
+  hash: ""
+
+currency:
+  name: "Street Cred"
+  start: 0
+
+market:
+  refresh-seconds: 300
+  # entries: id: price
+  items:
+    lockpick: 15
+    molotov: 25
+    black_phone: 40
+    fake_id: 30
+    dirty_money: 1
+    crowbar: 20
+    silenced_pistol: 120
+    ammo_9mm: 5
+    kevlar_vest: 80
+    smoke_grenade: 35
+    hacking_device: 70
+    adrenaline_shot: 25
+props:
+  street_lamp: 50
+  crate: 20
+  graffiti_panel: 10
+  vendor_stall: 40
+  cctv_camera: 60
+
+
+criminal-world:
+  enabled: true
+  name: criminal
+  fog-effects: true
+  ambient-sounds: true
+  always-night: true
+  always-storm: true
+  portal:
+    frame-blocks: [COBBLED_DEEPSLATE, POLISHED_ANDESITE]
+    width: 4
+    height: 5
+    ignite-item: BLACK_PHONE
